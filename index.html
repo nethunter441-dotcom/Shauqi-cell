@@ -32,7 +32,10 @@
         body::before {
             content: "";
             position: fixed;
-            inset: 0;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
             z-index: -1;
             background:
                 linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
@@ -46,7 +49,7 @@
         header {
             background:
                 linear-gradient(rgba(0,74,153,0.78), rgba(0,74,153,0.78)),
-                url('/shauqi-cell.png');
+                url('https://i.postimg.cc/43ZmbDdh/1776953571300.png');
             background-size: cover;
             background-position: center;
             color: #fff;
@@ -235,6 +238,21 @@
             width: 100%;
             height: 100%;
             border: 0;
+        }
+
+        .link-maps-bawah {
+            display: block;
+            text-align: center;
+            font-weight: bold;
+            color: #004a99;
+            text-decoration: none;
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
+
+        .link-maps-bawah:hover {
+            text-decoration: underline;
+            color: #ff0000;
         }
 
         /* GALERI */
@@ -500,9 +518,10 @@
 
         <div class="logo-frame">
             <img
-                src="/shauqi-cell.png"
+                src="https://i.postimg.cc/43ZmbDdh/1776953571300.png"
                 class="logo-header"
-                alt="Logo Shauqi Cell">
+                alt="Logo Shauqi Cell"
+                onerror="this.style.display='none';">
         </div>
 
         <h1>𝒔𝒉𝒂𝒖𝒒𝒊 𝒄𝒆𝒍𝒍</h1>
@@ -566,8 +585,11 @@
 
 <!-- PROMO -->
 <div class="sub-promo">
+
     Menerima Jasa Service Handphone dan Elektronik Lainnya
+
 </div>
+
 
 <div class="container">
 
@@ -579,25 +601,31 @@
         </h2>
 
         <div class="media-box">
+
             <iframe
                 src="https://www.youtube.com/embed/0uX7I6ARmu4"
                 title="Video Dokumentasi Shauqi Cell"
                 loading="lazy"
                 allowfullscreen>
             </iframe>
+
         </div>
 
         <h3 style="color:#004a99; margin-top:30px;">
+
             🎬 Klimbing Electro Channel - Video Service & Tips
+
         </h3>
 
         <div class="media-box">
+
             <iframe
                 src="https://www.youtube.com/embed/0uX7I6ARmu4"
                 title="Klimbing Electro Channel"
                 loading="lazy"
                 allowfullscreen>
             </iframe>
+
         </div>
 
         <a
@@ -605,23 +633,30 @@
             target="_blank"
             rel="noopener noreferrer"
             class="btn-youtube">
+
             📺 Kunjungi Channel YouTube Saya
+
         </a>
 
         <h3 style="color:#004a99; margin-top:40px;">
+
             🎬 Video Service Terbaru
+
         </h3>
 
         <div class="media-box">
+
             <iframe
                 src="https://www.youtube.com/embed/0uX7I6ARmu4"
                 title="Microskop sederhana multi fungsi"
                 loading="lazy"
                 allowfullscreen>
             </iframe>
+
         </div>
 
     </section>
+
 
     <!-- GALERI -->
     <section id="gallery">
@@ -633,40 +668,50 @@
         <div class="gallery-container">
 
             <div class="gallery-item">
+
                 <img
-                    src="/shauqi-cell.png"
+                    src="https://i.postimg.cc/43ZmbDdh/1776953571300.png"
                     alt="Logo Shauqi Cell"
                     loading="lazy"
                     onclick="openLightbox(this)"
                     onerror="this.parentElement.classList.add('image-failed');">
+
             </div>
 
             <div class="gallery-item">
+
                 <img
                     src="https://i.postimg.cc/GpJ6mp59/images-(2).jpg"
                     alt="Foto latar Shauqi Cell"
                     loading="lazy"
                     onclick="openLightbox(this)"
                     onerror="this.parentElement.classList.add('image-failed');">
+
             </div>
 
             <div class="gallery-item">
+
                 <img
                     src="https://via.placeholder.com/400/004a99/FFFFFF?text=Service+HP"
                     alt="Service HP"
                     loading="lazy"
                     onclick="openLightbox(this)"
                     onerror="this.parentElement.classList.add('image-failed');">
+
             </div>
 
         </div>
 
     </section>
 
+
     <!-- LIGHTBOX -->
     <div id="lightbox">
 
-        <span class="close" onclick="closeLightbox()">×</span>
+        <span class="close"
+              onclick="closeLightbox()">
+            ×
+        </span>
 
         <img
             id="lightbox-image"
@@ -674,6 +719,7 @@
             alt="Galeri Shauqi Cell">
 
     </div>
+
 
     <!-- ULASAN -->
     <section id="ulasan">
@@ -684,7 +730,9 @@
 
         <div class="review-section">
 
-            <form id="formUlasan">
+            <form id="formUlasan"
+                  action="https://formspree.io/f/xdayjkez"
+                  method="POST">
 
                 <input
                     type="text"
@@ -706,11 +754,25 @@
                     id="bintang"
                     required>
 
-                    <option value="⭐⭐⭐⭐⭐">⭐⭐⭐⭐⭐ (Sangat Puas)</option>
-                    <option value="⭐⭐⭐⭐">⭐⭐⭐⭐ (Puas)</option>
-                    <option value="⭐⭐⭐">⭐⭐⭐ (Cukup)</option>
-                    <option value="⭐⭐">⭐⭐ (Kurang)</option>
-                    <option value="⭐">⭐ (Buruk)</option>
+                    <option value="⭐⭐⭐⭐⭐">
+                        ⭐⭐⭐⭐⭐ (Sangat Puas)
+                    </option>
+
+                    <option value="⭐⭐⭐⭐">
+                        ⭐⭐⭐⭐ (Puas)
+                    </option>
+
+                    <option value="⭐⭐⭐">
+                        ⭐⭐⭐ (Cukup)
+                    </option>
+
+                    <option value="⭐⭐">
+                        ⭐⭐ (Kurang)
+                    </option>
+
+                    <option value="⭐">
+                        ⭐ (Buruk)
+                    </option>
 
                 </select>
 
@@ -720,7 +782,8 @@
                     rows="4"
                     maxlength="2000"
                     placeholder="Tulis ulasan Anda di sini..."
-                    required></textarea>
+                    required>
+                </textarea>
 
                 <button
                     type="submit"
@@ -731,11 +794,14 @@
 
                 </button>
 
-                <div id="statusUlasan" aria-live="polite"></div>
+                <div id="statusUlasan"
+                     aria-live="polite">
+                </div>
 
             </form>
 
         </div>
+
 
         <div id="listUlasan" style="margin-top:20px;">
 
@@ -749,6 +815,7 @@
 
 </div>
 
+
 <!-- FOOTER -->
 <div class="footer">
 
@@ -757,54 +824,4 @@
     </p>
 
     <p>
-        Desa Langgea, Kec. Ranomeeto,
-        Kab. Konawe Selatan, Sulawesi Tenggara
-    </p>
-
-    <p>
-        Spesialis Service HP & Elektro Service KDI
-    </p>
-
-    <p>
-        &copy; <span id="tahun"></span> Shauqi Cell.
-        Semua Hak Dilindungi.
-    </p>
-
-</div>
-
-<script>
-
-    /* JAM DIGITAL WITA */
-    function updateJam() {
-
-        const sekarang = new Date();
-
-        const opsi = {
-            timeZone: 'Asia/Makassar',
-            hour: '2-digit',
-            minute: '2-digit',
-            second: '2-digit',
-            hour12: false
-        };
-
-        const waktu = new Intl.DateTimeFormat(
-            'en-GB',
-            opsi
-        ).format(sekarang);
-
-        document.getElementById('jam-digital').textContent =
-            waktu.replace(/:/g, ' : ') + ' WITA';
-
-    }
-
-    updateJam();
-    setInterval(updateJam, 1000);
-
-    /* TAHUN OTOMATIS */
-    document.getElementById('tahun').textContent =
-        new Date().getFullYear();
-
-    /* LIGHTBOX GALERI */
-    function openLightbox(img) {
-
-    
+   
